@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhoneDock</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="scan">Scan to connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="accessibility">Open accessibility settings</string>
+    <string name="control_description">Allows PhoneDock to send taps, swipes, navigation and text from your connected PC.</string>
+</resources>

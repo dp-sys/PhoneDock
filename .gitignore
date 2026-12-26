@@ -1,0 +1,48 @@
+# Android and Gradle generated files
+.gradle/
+.kotlin/
+**/build/
+android/local.properties
+android/.externalNativeBuild/
+android/.cxx/
+*.apk
+*.aab
+*.apks
+
+# Signing keys and local credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+.env
+.env.*
+!.env.example
+
+# Python caches, environments and packaging output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+*.spec
+*.exe
+
+# Locally built release assets (publish separately through GitHub Releases)
+/release/
+
+# Editor, OS and runtime files
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
