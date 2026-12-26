@@ -2,6 +2,17 @@
 
 Mirror and control your Android phone from a Windows PC over Wi-Fi or a hotspot. PhoneDock is designed for Windows 11 laptops and desktops paired with Android phones or tablets, using a QR code to connect.
 
+## Features
+
+- Wireless screen mirroring over the local network, targeting up to 60 FPS with adaptive quality.
+- Live mouse control for taps, long presses, swipes and scrolling, plus Windows keyboard input.
+- Borderless window with right-edge docking and automatic portrait/landscape adjustment.
+- Back, Home, Recents and phone Lock controls.
+- Bidirectional text clipboard sharing, including Ctrl+C and Ctrl+V.
+- Phone screen dimming and blackout modes with automatic restoration after disconnection.
+- QR-based pairing with a fresh connection token per session.
+- Standalone Windows EXE and Android APK for simple installation.
+
 ## Download
 
 Open this repository's **Releases** page and download both files from the latest release.
